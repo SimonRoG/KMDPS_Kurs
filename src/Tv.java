@@ -38,7 +38,7 @@ public class Tv {
     static final int PACKED = 6;
     static final int BUFFER = 7;
 
-    static void qs(String name, int batch, double p, double q, boolean useStage) {
+    static void qs(int batch, double p, double q, boolean useStage) {
         Element.resetIds();
         ArrayList<Element> list = new ArrayList<>();
 
@@ -91,25 +91,48 @@ public class Tv {
         new Model(list).simulate(TIME);
         System.setOut(console);
 
-        System.out.println("qs " + name + " created = " + create.getQuantity() * batch + ", done = " + out.getQuantity());
+        int done = out.getQuantity();
+        System.out.println("queueing system:");
+        System.out.println("arrived: " + create.getQuantity() * batch + " tv");
+        System.out.println("processed: " + done + " tv");
+        System.out.println("checks: " + check.getQuantity());
+        System.out.printf("checks per tv: %.4f%n", (double) check.getQuantity() / done);
+        System.out.println("tunings: " + tune.getQuantity());
+        System.out.printf("tunings per check: %.4f%n", (double) tune.getQuantity() / check.getQuantity());
+        double busyStage = useStage ? stage.getMeanLoad() / TIME : 0;
+        print(done, check.getMeanLoad() / TIME, tune.getMeanLoad() / TIME, busyStage, check.getMeanQueue() / TIME, tune.getMeanQueue() / TIME, useStage);
     }
 
-    static void petri(String name, int batch, double p, double q, boolean useStage) {
-        Place[] places = { new Place("source", SOURCE_MARKING), new Place("wait_ctrl", 0), new Place("ctrl_free", CONTROLLERS), new Place("checked", 0), new Place("wait_tune", 0), new Place("tuner_free", TUNERS), new Place("packed", 0), new Place("buffer", 0) };
+    static void petri(int batch, double p, double q, boolean useStage) {
+        // prettier-ignore
+        Place[] places = {
+            new Place("source", SOURCE_MARKING),
+            new Place("wait_ctrl", 0),
+            new Place("ctrl_free", CONTROLLERS),
+            new Place("checked", 0),
+            new Place("wait_tune", 0),
+            new Place("tuner_free", TUNERS),
+            new Place("packed", 0),
+            new Place("buffer", 0)
+        };
 
         int[] generateOut = new int[batch + 1];
         Arrays.fill(generateOut, useStage ? BUFFER : WAIT_CHECK);
         generateOut[0] = SOURCE;
         int tuneOut = q > 0 ? BUFFER : WAIT_CHECK;
 
+        Transition check = uniform("check", CHECK_MIN, CHECK_MAX, new int[] { WAIT_CHECK, CHECK_FREE }, new int[] { CHECKED, CHECK_FREE });
+        Transition tune = uniform("tune", TUNE_MIN, TUNE_MAX, new int[] { WAIT_TUNE, TUNER_FREE }, new int[] { tuneOut, TUNER_FREE });
+        Transition stage = fixed("stage", STAGE_TIME, CERTAIN, new int[] { BUFFER }, new int[] { WAIT_CHECK });
+
         ArrayList<Transition> list = new ArrayList<>();
         list.add(uniform("generate", GAP_MIN, GAP_MAX, new int[] { SOURCE }, generateOut));
-        list.add(uniform("check", CHECK_MIN, CHECK_MAX, new int[] { WAIT_CHECK, CHECK_FREE }, new int[] { CHECKED, CHECK_FREE }));
+        list.add(check);
         list.add(fixed("accept", INSTANT, 1 - p, new int[] { CHECKED }, new int[] { PACKED }));
         list.add(fixed("reject", INSTANT, p, new int[] { CHECKED }, new int[] { WAIT_TUNE }));
-        list.add(uniform("tune", TUNE_MIN, TUNE_MAX, new int[] { WAIT_TUNE, TUNER_FREE }, new int[] { tuneOut, TUNER_FREE }));
+        list.add(tune);
         if (useStage) {
-            list.add(fixed("stage", STAGE_TIME, CERTAIN, new int[] { BUFFER }, new int[] { WAIT_CHECK }));
+            list.add(stage);
         }
         if (q > 0) {
             list.add(fixed("pack", INSTANT, q, new int[] { BUFFER }, new int[] { PACKED }));
@@ -118,7 +141,33 @@ public class Tv {
 
         new PetriSim(places, list.toArray(new Transition[0])).go(TIME);
 
-        System.out.println("petri " + name + " done = " + places[PACKED].mark);
+        int done = places[PACKED].mark;
+        System.out.println("stochastic petri net:");
+        System.out.println("processed: " + done + " tv");
+        print(done, check.getMean(TIME), tune.getMean(TIME), stage.getMean(TIME), places[WAIT_CHECK].getMean(TIME), places[WAIT_TUNE].getMean(TIME), useStage);
+    }
+
+    static void print(int done, double busyCheck, double busyTune, double busyStage, double queueCheck, double queueTune, boolean useStage) {
+        System.out.println();
+        System.out.println("device load:");
+        System.out.printf("controllers: %.4f%n", busyCheck / CONTROLLERS);
+        System.out.printf("tuner: %.4f%n", busyTune / TUNERS);
+        if (useStage) {
+            System.out.printf("extra stage: %.4f%n", busyStage / STAGE_DEVICES);
+        }
+        System.out.printf("mean busy devices: %.4f%n", busyCheck + busyTune + busyStage);
+        System.out.println();
+        System.out.println("mean queue length:");
+        System.out.printf("controllers: %.4f%n", queueCheck);
+        System.out.printf("tuner: %.4f%n", queueTune);
+        double inSystem = busyCheck + busyTune + busyStage + queueCheck + queueTune;
+        double throughput = done / TIME;
+        System.out.println();
+        System.out.println("sojourn time by little's law:");
+        System.out.printf("mean in system: %.4f tv%n", inSystem);
+        System.out.printf("throughput: %.4f tv/min%n", throughput);
+        System.out.printf("mean sojourn time: %.4f min%n", inSystem / throughput);
+        System.out.println();
     }
 
     static Transition uniform(String name, double min, double max, int[] in, int[] out) {

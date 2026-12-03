@@ -8,7 +8,8 @@ public class Main {
     }
 
     static void run(String name, int batch, double p, double q, boolean useStage) {
-        Tv.qs(name, batch, p, q, useStage);
-        Tv.petri(name, batch, p, q, useStage);
+        System.out.printf("%s, time: %.0f min%n%n", name, Tv.TIME);
+        Tv.qs(batch, p, q, useStage);
+        Tv.petri(batch, p, q, useStage);
     }
 }
