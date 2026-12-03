@@ -1,5 +1,6 @@
 import java.io.*;
 import java.util.*;
+import petri.*;
 import sim.*;
 import sim.Process;
 
@@ -21,6 +22,21 @@ public class Tv {
     static final double CHANGE3_TUNE_PROB = 0.05;
     static final double STAGE_TIME = 5;
     static final int STAGE_DEVICES = 10;
+    static final int TUNERS = 1;
+    static final int SOURCE_MARKING = 1;
+    static final int PRIORITY = 1;
+    static final int UNLIMITED = Integer.MAX_VALUE;
+    static final double INSTANT = 0;
+    static final double NO_SPREAD = 0;
+    static final double CERTAIN = 1;
+    static final int SOURCE = 0;
+    static final int WAIT_CHECK = 1;
+    static final int CHECK_FREE = 2;
+    static final int CHECKED = 3;
+    static final int WAIT_TUNE = 4;
+    static final int TUNER_FREE = 5;
+    static final int PACKED = 6;
+    static final int BUFFER = 7;
 
     static void qs(String name, int batch, double p, double q, boolean useStage) {
         Element.resetIds();
@@ -76,5 +92,40 @@ public class Tv {
         System.setOut(console);
 
         System.out.println("qs " + name + " created = " + create.getQuantity() * batch + ", done = " + out.getQuantity());
+    }
+
+    static void petri(String name, int batch, double p, double q, boolean useStage) {
+        Place[] places = { new Place("source", SOURCE_MARKING), new Place("wait_ctrl", 0), new Place("ctrl_free", CONTROLLERS), new Place("checked", 0), new Place("wait_tune", 0), new Place("tuner_free", TUNERS), new Place("packed", 0), new Place("buffer", 0) };
+
+        int[] generateOut = new int[batch + 1];
+        Arrays.fill(generateOut, useStage ? BUFFER : WAIT_CHECK);
+        generateOut[0] = SOURCE;
+        int tuneOut = q > 0 ? BUFFER : WAIT_CHECK;
+
+        ArrayList<Transition> list = new ArrayList<>();
+        list.add(uniform("generate", GAP_MIN, GAP_MAX, new int[] { SOURCE }, generateOut));
+        list.add(uniform("check", CHECK_MIN, CHECK_MAX, new int[] { WAIT_CHECK, CHECK_FREE }, new int[] { CHECKED, CHECK_FREE }));
+        list.add(fixed("accept", INSTANT, 1 - p, new int[] { CHECKED }, new int[] { PACKED }));
+        list.add(fixed("reject", INSTANT, p, new int[] { CHECKED }, new int[] { WAIT_TUNE }));
+        list.add(uniform("tune", TUNE_MIN, TUNE_MAX, new int[] { WAIT_TUNE, TUNER_FREE }, new int[] { tuneOut, TUNER_FREE }));
+        if (useStage) {
+            list.add(fixed("stage", STAGE_TIME, CERTAIN, new int[] { BUFFER }, new int[] { WAIT_CHECK }));
+        }
+        if (q > 0) {
+            list.add(fixed("pack", INSTANT, q, new int[] { BUFFER }, new int[] { PACKED }));
+            list.add(fixed("back", INSTANT, 1 - q, new int[] { BUFFER }, new int[] { WAIT_CHECK }));
+        }
+
+        new PetriSim(places, list.toArray(new Transition[0])).go(TIME);
+
+        System.out.println("petri " + name + " done = " + places[PACKED].mark);
+    }
+
+    static Transition uniform(String name, double min, double max, int[] in, int[] out) {
+        return new Transition(name, (min + max) / 2, Transition.Dist.UNI, (max - min) / 2, PRIORITY, UNLIMITED, in, out);
+    }
+
+    static Transition fixed(String name, double time, double prob, int[] in, int[] out) {
+        return new Transition(name, time, Transition.Dist.DET, NO_SPREAD, PRIORITY, prob, UNLIMITED, in, out);
     }
 }
