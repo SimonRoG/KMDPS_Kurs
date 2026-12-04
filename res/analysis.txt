@@ -1,0 +1,36 @@
+pilot, welch smoothed w after 60000 min: min 81.9, max 92.0
+runs, sigma of base w = 16.4775 min, m for eps = 10 min: 10.4
+m = 30 gives half width 6.153 min
+qs base  rho_c 0.9629 +- 0.0004  rho_t 0.9646 +- 0.0019  lq_check 1.1537 +- 0.0114  lq_tune 13.3046 +- 1.1136  w 95.4249 +- 6.1528  throughput 0.1818 +- 0.0000
+qs 1     rho_c 1.0000 +- 0.0000  rho_t 0.9972 +- 0.0013  lq_check 96026.4610 +- 67.5754  lq_tune 92.6125 +- 17.2417  w 508825.0288 +- 543.6775  throughput 0.1889 +- 0.0001
+qs 2     rho_c 0.8989 +- 0.0003  rho_t 0.8985 +- 0.0016  lq_check 0.4098 +- 0.0022  lq_tune 3.7772 +- 0.0773  w 37.8616 +- 0.4312  throughput 0.1818 +- 0.0000
+qs 3     rho_c 0.8611 +- 0.0002  rho_t 0.2862 +- 0.0013  lq_check 0.2308 +- 0.0012  lq_tune 0.0520 +- 0.0009  w 17.6010 +- 0.0167  throughput 0.1818 +- 0.0000
+pn base  rho_c 0.9626 +- 0.0004  rho_t 0.9623 +- 0.0023  lq_check 1.1402 +- 0.0124  lq_tune 12.7018 +- 1.0263  w 92.0211 +- 5.6903  throughput 0.1818 +- 0.0000
+pn 1     rho_c 1.0000 +- 0.0000  rho_t 0.9961 +- 0.0011  lq_check 87290.5026 +- 52.6266  lq_tune 99.6498 +- 22.2576  w 462745.4705 +- 455.6672  throughput 0.1889 +- 0.0001
+pn 2     rho_c 0.8990 +- 0.0003  rho_t 0.8975 +- 0.0024  lq_check 0.4106 +- 0.0026  lq_tune 3.7746 +- 0.1539  w 37.8403 +- 0.8696  throughput 0.1818 +- 0.0000
+pn 3     rho_c 0.8612 +- 0.0003  rho_t 0.2874 +- 0.0010  lq_check 0.2301 +- 0.0016  lq_tune 0.0519 +- 0.0007  w 17.6056 +- 0.0165  throughput 0.1818 +- 0.0000
+overlap of intervals qs and pn, scenario base: 5 of 5
+overlap of intervals qs and pn, scenario 1: 3 of 5
+overlap of intervals qs and pn, scenario 2: 5 of 5
+overlap of intervals qs and pn, scenario 3: 5 of 5
+scenario 1, growth of the queue to controllers: slope 0.1733 +- 0.0010 per min, theory 0.1747
+point means: 17.16 14.00 33.49 19.26 18.59 15.16 89.04 24.56
+point variances: 0.006979 0.003211 0.6492 0.03295 0.04064 0.01158 153.5 0.2229
+cochran G = 0.9937, G crit = 0.2119
+reproducibility variance = 19.3109, dof = 232
+student t crit = 1.9702
+b0    b =   28.9077  t =  101.910  significant
+b1    b =  -10.6615  t =   37.586  significant
+b2    b =   12.6783  t =   44.696  significant
+b3    b =    7.9289  t =   27.952  significant
+b12   b =   -9.0142  t =   31.779  significant
+b13   b =   -6.3153  t =   22.264  significant
+b23   b =    7.2838  t =   25.678  significant
+b123  b =   -6.2482  t =   22.027  significant
+fisher with all significant terms: l = 8, N - l = 0
+fisher linear model l = 4: F1 = 22.0842, F2 = 662.5258, F crit = 2.4106
+complexity, linear fit of time against T, r = 1.00000, 0.4626 ms per 1000 min
+T =   100000  time =     45.8 ms  events =     42654  1.074 us per event
+T =   200000  time =     92.1 ms  events =     85563  1.076 us per event
+T =   400000  time =    184.0 ms  events =    171102  1.076 us per event
+T =  1000000  time =    462.1 ms  events =    427867  1.080 us per event
