@@ -1,0 +1,7 @@
+flowchart TB
+  init(["tcurr = 0"]) --> cond{"tcurr < T"}
+  cond -->|"так"| find["Вибрати e<br/>з мінімальним tnext"]
+  find --> stat["Накопичити статистику,<br/>tcurr = tnext"]
+  stat --> act["Виконати e.outAct() та події<br/>з tnext = tcurr"]
+  act --> cond
+  cond -->|"ні"| result(["Вивід результатів"])

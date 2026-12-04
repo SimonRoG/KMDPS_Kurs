@@ -1,0 +1,30 @@
+flowchart LR
+  P0(("P0<br/>1")) <--> T0
+  subgraph s0["T0"]
+    T0@{ shape: fork }
+  end
+  T0 --> P1(("P1"))
+  P1 --> T1
+  subgraph s1["T1"]
+    T1@{ shape: fork }
+  end
+  P2(("P2<br/>2")) <--> T1
+  T1 --> P3(("P3"))
+  P3 --> T2
+  P3 --> T3
+  subgraph s2["T2"]
+    T2@{ shape: fork }
+  end
+  subgraph s3["T3"]
+    T3@{ shape: fork }
+  end
+  T2 --> P6(("P6"))
+  T3 --> P4(("P4"))
+  P4 --> T4
+  subgraph s4["T4"]
+    T4@{ shape: fork }
+  end
+  P5(("P5<br/>1")) <--> T4
+  T4 --> P1
+  classDef bare fill:none,stroke:none
+  class s0,s1,s2,s3,s4 bare
