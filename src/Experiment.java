@@ -167,18 +167,6 @@ public class Experiment {
         }
     }
 
-    static void growth() throws IOException {
-        try (PrintWriter w = open("growth.csv", "rep,t,queue")) {
-            for (int rep = 1; rep <= 10; rep++) {
-                Qs s = new Qs(BASE_GAP, Tv.CHANGE1_BATCH, Tv.TUNE_PROB, Tv.TUNER_TO_PACK, BASE_TUNE, false);
-                for (double t = 200; t <= 20_000; t += 200) {
-                    s.run(t);
-                    w.println(row(rep, t, s.check.getQueue()));
-                }
-            }
-        }
-    }
-
     static void factorial() throws IOException {
         try (PrintWriter w = open("factorial.csv", "point,rep,x1,x2,x3,gap,p,tune,w,lq_check,lq_tune,rho_c,rho_t")) {
             int point = 0;
@@ -211,15 +199,13 @@ public class Experiment {
     }
 
     public static void main(String[] args) throws IOException {
-        System.out.println("pilot (1/5)");
+        System.out.println("pilot (1/4)");
         pilot();
-        System.out.println("scenarios (2/5)");
+        System.out.println("scenarios (2/4)");
         scenarios();
-        System.out.println("growth (3/5)");
-        growth();
-        System.out.println("factorial (4/5)");
+        System.out.println("factorial (3/4)");
         factorial();
-        System.out.println("complexity (5/5)");
+        System.out.println("complexity (4/4)");
         complexity();
     }
 }
