@@ -1,0 +1,166 @@
+base, time: 1000000 min
+
+queueing system:
+arrived: 181915 tv
+processed: 181860 tv
+checks: 213978
+checks per tv: 1.1766
+tunings: 32065
+tunings per check: 0.1499
+
+device load:
+controllers: 0.9633
+tuner: 0.9605
+mean busy devices: 2.8871
+
+mean queue length:
+controllers: 1.2088
+tuner: 12.9467
+
+sojourn time by little's law:
+mean in system: 17.0426 tv
+throughput: 0.1819 tv/min
+mean sojourn time: 93.7127 min
+
+stochastic petri net:
+processed: 181730 tv
+
+device load:
+controllers: 0.9610
+tuner: 0.9531
+mean busy devices: 2.8751
+
+mean queue length:
+controllers: 1.0967
+tuner: 8.1354
+
+sojourn time by little's law:
+mean in system: 12.1072 tv
+throughput: 0.1817 tv/min
+mean sojourn time: 66.6218 min
+
+change 1, time: 1000000 min
+
+queueing system:
+arrived: 363438 tv
+processed: 188712 tv
+checks: 222264
+checks per tv: 1.1778
+tunings: 33303
+tunings per check: 0.1498
+
+device load:
+controllers: 1.0000
+tuner: 0.9982
+mean busy devices: 2.9982
+
+mean queue length:
+controllers: 87315.7864
+tuner: 159.3096
+
+sojourn time by little's law:
+mean in system: 87478.0941 tv
+throughput: 0.1887 tv/min
+mean sojourn time: 463553.4261 min
+
+stochastic petri net:
+processed: 189098 tv
+
+device load:
+controllers: 1.0000
+tuner: 0.9915
+mean busy devices: 2.9915
+
+mean queue length:
+controllers: 87238.2062
+tuner: 33.9420
+
+sojourn time by little's law:
+mean in system: 87275.1397 tv
+throughput: 0.1891 tv/min
+mean sojourn time: 461533.9121 min
+
+change 2, time: 1000000 min
+
+queueing system:
+arrived: 181785 tv
+processed: 181776 tv
+checks: 199685
+checks per tv: 1.0985
+tunings: 29800
+tunings per check: 0.1492
+
+device load:
+controllers: 0.8976
+tuner: 0.8960
+mean busy devices: 2.6913
+
+mean queue length:
+controllers: 0.4041
+tuner: 3.6848
+
+sojourn time by little's law:
+mean in system: 6.7802 tv
+throughput: 0.1818 tv/min
+mean sojourn time: 37.2996 min
+
+stochastic petri net:
+processed: 181909 tv
+
+device load:
+controllers: 0.9002
+tuner: 0.9036
+mean busy devices: 2.7040
+
+mean queue length:
+controllers: 0.4213
+tuner: 4.2408
+
+sojourn time by little's law:
+mean in system: 7.3660 tv
+throughput: 0.1819 tv/min
+mean sojourn time: 40.4926 min
+
+change 3, time: 1000000 min
+
+queueing system:
+arrived: 181676 tv
+processed: 181674 tv
+checks: 191171
+checks per tv: 1.0523
+tunings: 9497
+tunings per check: 0.0497
+
+device load:
+controllers: 0.8600
+tuner: 0.2843
+extra stage: 0.0908
+mean busy devices: 2.9127
+
+mean queue length:
+controllers: 0.2269
+tuner: 0.0501
+
+sojourn time by little's law:
+mean in system: 3.1897 tv
+throughput: 0.1817 tv/min
+mean sojourn time: 17.5574 min
+
+stochastic petri net:
+processed: 181976 tv
+
+device load:
+controllers: 0.8625
+tuner: 0.2907
+extra stage: 0.0910
+mean busy devices: 2.9257
+
+mean queue length:
+controllers: 0.2309
+tuner: 0.0551
+
+sojourn time by little's law:
+mean in system: 3.2116 tv
+throughput: 0.1820 tv/min
+mean sojourn time: 17.6488 min
+
