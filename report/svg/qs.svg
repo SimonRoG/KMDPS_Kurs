@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   height="188"
+   width="350"
+   viewBox="0 8 350 188"
+   font-family="sans-serif"
+   font-size="9"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="qs.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview6"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="3.0718085"
+     inkscape:cx="111.00952"
+     inkscape:cy="109.87013"
+     inkscape:window-width="2560"
+     inkscape:window-height="1366"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <defs
+     id="defs1">
+    <marker
+       id="a"
+       markerWidth="6"
+       markerHeight="5"
+       refX="5"
+       refY="2.5"
+       orient="auto">
+      <polygon
+         points="0 0,6 2.5,0 5"
+         fill="#000"
+         id="polygon1" />
+    </marker>
+  </defs>
+  <rect
+     x="0"
+     y="8"
+     width="350"
+     height="188"
+     fill="#ffffff"
+     id="rect1" />
+  <rect
+     id="q1"
+     x="50"
+     y="52"
+     width="36"
+     height="36"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="1" />
+  <path
+     style="fill:none;stroke:#000000;stroke-width:1px"
+     d="M 58,52 V 88 M 61.5,52 V 88 M 65,52 V 88 M 68.5,52 V 88 M 72,52 V 88 M 75.5,52 V 88 M 79,52 V 88"
+     id="q1-lines" />
+  <circle
+     id="k1a"
+     cx="150"
+     cy="28"
+     r="12"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="1" />
+  <text
+     x="150"
+     y="28"
+     text-anchor="middle"
+     dominant-baseline="middle"
+     id="k1at">K<tspan
+   dy="2"
+   font-size="7"
+   id="tspan1">1</tspan></text>
+  <circle
+     id="k1b"
+     cx="150"
+     cy="112"
+     r="12"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="1" />
+  <text
+     x="150"
+     y="112"
+     text-anchor="middle"
+     dominant-baseline="middle"
+     id="k1bt">K<tspan
+   dy="2"
+   font-size="7"
+   id="tspan2">1</tspan></text>
+  <text
+     x="290"
+     y="24"
+     text-anchor="middle"
+     id="out">Цех упаковування</text>
+  <rect
+     id="q2"
+     x="272"
+     y="150"
+     width="36"
+     height="36"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="1" />
+  <path
+     style="fill:none;stroke:#000000;stroke-width:1px"
+     d="M 280,150 V 186 M 283.5,150 V 186 M 287,150 V 186 M 290.5,150 V 186 M 294,150 V 186 M 297.5,150 V 186 M 301,150 V 186"
+     id="q2-lines" />
+  <circle
+     id="k2"
+     cx="68"
+     cy="168"
+     r="12"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="1" />
+  <text
+     x="68"
+     y="168"
+     text-anchor="middle"
+     dominant-baseline="middle"
+     id="k2t">K<tspan
+   dy="2"
+   font-size="7"
+   id="tspan3">2</tspan></text>
+  <text
+     x="28"
+     y="64"
+     text-anchor="middle"
+     id="l0">λ<tspan
+   dy="2"
+   font-size="7"
+   id="tspan4">0</tspan></text>
+  <text
+     x="248"
+     y="64"
+     text-anchor="middle"
+     id="l1">λ<tspan
+   dy="2"
+   font-size="7"
+   id="tspan5">1</tspan></text>
+  <text
+     x="180"
+     y="162"
+     text-anchor="middle"
+     id="l2">λ<tspan
+   dy="2"
+   font-size="7"
+   id="tspan6">2</tspan></text>
+  <text
+     x="284"
+     y="50"
+     text-anchor="end"
+     id="p85">0,85</text>
+  <text
+     x="284"
+     y="106"
+     text-anchor="end"
+     id="p15">0,15</text>
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 8,70 H 50"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     inkscape:connection-end="#q1"
+     id="path1" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="m 86,70 h 64 V 40"
+     inkscape:connector-type="orthogonal"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#q1"
+     inkscape:connection-end="#k1a"
+     id="path2" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="m 86,70 h 64 v 30"
+     inkscape:connector-type="orthogonal"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#q1"
+     inkscape:connection-end="#k1b"
+     id="path3" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     d="m 162,28 h 43 v 42"
+     inkscape:connector-type="orthogonal"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#k1a"
+     id="path4" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+     d="m 162,112 h 43 V 70"
+     inkscape:connector-type="orthogonal"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#k1b"
+     id="path5" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="m 205,70 h 85 V 29"
+     inkscape:connector-type="orthogonal"
+     inkscape:connector-curvature="0"
+     id="path6" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 206.5,70 H 290 v 80"
+     inkscape:connector-type="orthogonal"
+     inkscape:connector-curvature="0"
+     inkscape:connection-end="#q2"
+     id="path7" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 272,168 80,168"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#q2"
+     inkscape:connection-end="#k2"
+     id="path8" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 68,156 V 88"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#k2"
+     inkscape:connection-end="#q1"
+     id="path9" />
+</svg>

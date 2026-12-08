@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   height="160"
+   width="345"
+   viewBox="10 12 345 160"
+   font-family="sans-serif"
+   font-size="9"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="petri.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="3.1172074"
+     inkscape:cx="184.78078"
+     inkscape:cy="135.21718"
+     inkscape:window-width="2560"
+     inkscape:window-height="1366"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <defs
+     id="defs1">
+    <marker
+       id="a"
+       markerWidth="6"
+       markerHeight="5"
+       refX="5"
+       refY="2.5"
+       orient="auto">
+      <polygon
+         points="0 0,6 2.5,0 5"
+         fill="#000"
+         id="polygon1" />
+    </marker>
+  </defs>
+  <rect
+     x="10"
+     y="12"
+     width="345"
+     height="160"
+     fill="#ffffff"
+     id="rect1" />
+  <circle
+     id="p0"
+     cx="30"
+     cy="100"
+     r="12"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="1" />
+  <circle
+     id="p1"
+     cx="115"
+     cy="100"
+     r="12"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="1" />
+  <circle
+     id="p2"
+     cx="165"
+     cy="45"
+     r="12"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="1" />
+  <circle
+     id="p3"
+     cx="225"
+     cy="100"
+     r="12"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="1" />
+  <circle
+     id="p6"
+     cx="335"
+     cy="100"
+     r="12"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="1" />
+  <circle
+     id="p4"
+     cx="130"
+     cy="150"
+     r="12"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="1" />
+  <circle
+     id="p5"
+     cx="30"
+     cy="150"
+     r="12"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="1" />
+  <rect
+     id="t0"
+     x="69"
+     y="90"
+     width="2"
+     height="20"
+     fill="#000000" />
+  <rect
+     id="t1"
+     x="164"
+     y="90"
+     width="2"
+     height="20"
+     fill="#000000" />
+  <rect
+     id="t2"
+     x="279"
+     y="90"
+     width="2"
+     height="20"
+     fill="#000000" />
+  <rect
+     id="t3"
+     x="189"
+     y="140"
+     width="2"
+     height="20"
+     fill="#000000" />
+  <rect
+     id="t4"
+     x="69"
+     y="140"
+     width="2"
+     height="20"
+     fill="#000000" />
+  <text
+     x="115"
+     y="82"
+     text-anchor="middle"
+     id="np1">P1</text>
+  <text
+     x="165"
+     y="27"
+     text-anchor="middle"
+     id="np2">P2</text>
+  <text
+     x="225"
+     y="82"
+     text-anchor="middle"
+     id="np3">P3</text>
+  <text
+     x="335"
+     y="82"
+     text-anchor="middle"
+     id="np6">P6</text>
+  <text
+     x="130"
+     y="132"
+     text-anchor="middle"
+     id="np4">P4</text>
+  <text
+     x="30"
+     y="132"
+     text-anchor="middle"
+     id="np5">P5</text>
+  <text
+     x="170"
+     y="88"
+     text-anchor="start"
+     id="nt1">T1</text>
+  <text
+     x="280"
+     y="86"
+     text-anchor="middle"
+     id="nt2">T2</text>
+  <text
+     x="190"
+     y="136"
+     text-anchor="middle"
+     id="nt3">T3</text>
+  <text
+     x="70"
+     y="136"
+     text-anchor="middle"
+     id="nt4">T4</text>
+  <text
+     x="30"
+     y="82"
+     text-anchor="middle"
+     id="np0">P0</text>
+  <text
+     x="70"
+     y="86"
+     text-anchor="middle"
+     id="nt0">T0</text>
+  <circle
+     id="mp5"
+     cx="30"
+     cy="150"
+     r="3"
+     fill="#000000" />
+  <text
+     x="165"
+     y="45"
+     text-anchor="middle"
+     dominant-baseline="middle"
+     id="mp2">2</text>
+  <circle
+     id="mp0"
+     cx="30"
+     cy="100"
+     r="3"
+     fill="#000000" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 42,100 69,100"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#p0"
+     inkscape:connection-end="#t0"
+     id="path1" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 69,100 42,100"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#t0"
+     inkscape:connection-end="#p0"
+     id="path2" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 71,100 103,100"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#t0"
+     inkscape:connection-end="#p1"
+     id="path3" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 127,100 164,100"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#p1"
+     inkscape:connection-end="#t1"
+     id="path4" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 165,57 165,90"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#p2"
+     inkscape:connection-end="#t1"
+     id="path5" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 165,90 165,57"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#t1"
+     inkscape:connection-end="#p2"
+     id="path6" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 166,100 213,100"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#t1"
+     inkscape:connection-end="#p3"
+     id="path7" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 237,100 279,100"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#p3"
+     inkscape:connection-end="#t2"
+     id="path8" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 281,100 323,100"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#t2"
+     inkscape:connection-end="#p6"
+     id="path9" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 218.252,109.923 191,150"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#p3"
+     inkscape:connection-end="#t3"
+     id="path10" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 189,150 142,150"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#t3"
+     inkscape:connection-end="#p4"
+     id="path11" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 118,150 71,150"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#p4"
+     inkscape:connection-end="#t4"
+     id="path12" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 42,150 69,150"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#p5"
+     inkscape:connection-end="#t4"
+     id="path13" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 69,150 42,150"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#t4"
+     inkscape:connection-end="#p5"
+     id="path14" />
+  <path
+     style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-end:url(#a)"
+     d="M 71,150 107.072,109.009"
+     inkscape:connector-type="polyline"
+     inkscape:connector-curvature="0"
+     inkscape:connection-start="#t4"
+     inkscape:connection-end="#p1"
+     id="path15" />
+</svg>
